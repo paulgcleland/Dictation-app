@@ -1,0 +1,11 @@
+{
+  "name": "Gemini Scribe",
+  "description": "A real-time AI-powered dictation app that transcribes audio and interprets verbal commands for punctuation and formatting.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "audio_to_text",
+    "real_time_multimodal"
+  ]
+}
